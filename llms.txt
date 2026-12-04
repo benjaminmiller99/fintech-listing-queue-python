@@ -1,0 +1,19 @@
+# fintech-listing-queue-python
+
+> Aggregate fintech listings with a reviewable scrape and queue boundary.
+
+## What this repository proves
+
+User outcome: A compact example of separating source collection from risk-sensitive listing review.
+Use case: fintech source aggregation
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `from src.fintech_aggregate import risk_for`
+
+Infrai capabilities used: web.search, web.scrape, queue.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_fintech_aggregate.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
